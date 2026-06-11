@@ -8,6 +8,10 @@
 
     <link class="magnetic-item" rel="icon" href="assets/img/favicon.jpeg" type="image/png">
 
+    <link rel="preload" href="assets/img/heroooh.png" as="image" fetchpriority="high">
+    <link rel="preload" href="assets/img/hero2.png" as="image">
+    <link rel="preload" href="assets/img/hero-experential.jpeg" as="image">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -15,7 +19,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
 
     <style>
@@ -1107,7 +1111,7 @@
         <div class="container">
             <nav class="navbar-minimal">
                 <a href="index.html" class="brand-logo magnetic-item">
-                    <img src="assets/img/logo.png" alt="AI Media Logo">
+                    <img src="assets/img/logo.png" alt="AI Media Logo" fetchpriority="high" loading="eager">
                 </a>
                 <button class="menu-trigger magnetic-item" id="menuToggle">
                     <span class="line"></span>
@@ -1166,14 +1170,15 @@
 
                     <div class="carousel-item active h-100 w-100" data-bs-interval="6000">
                         <div class="lookbook-img-wrapper">
-                            <img src="assets/img/heroooh.png" class="lookbook-img" alt="Out of Home Visibility Network">
+                            <img src="assets/img/heroooh.png" class="lookbook-img" alt="Out of Home Visibility Network"
+                                fetchpriority="high" loading="eager" decoding="sync">
                         </div>
                         <div class="hero-gradient-overlay"></div>
                         <div class="lookbook-content-container d-flex align-items-end">
                             <div class="container pb-4">
                                 <div class="hero-text-reveal">
-                                    <h1 class="lookbook-headline">Attention<br><span
-                                            class="text-orange">is the currency.</span></h1>
+                                    <h1 class="lookbook-headline">Attention<br><span class="text-orange">is the
+                                            currency.</span></h1>
                                     <div class="lookbook-metadata-strip">
                                         <div class="meta-block">
                                             <span class="meta-label">Location</span>
@@ -1191,8 +1196,8 @@
 
                     <div class="carousel-item h-100 w-100" data-bs-interval="6000">
                         <div class="lookbook-img-wrapper">
-                            <img src="assets/img/hero2.png" class="lookbook-img"
-                                alt="Strategic Procurement Management">
+                            <img src="assets/img/hero2.png" class="lookbook-img" alt="Strategic Procurement Management"
+                                loading="lazy" decoding="async">
                         </div>
                         <div class="hero-gradient-overlay"></div>
                         <div class="lookbook-content-container d-flex align-items-end">
@@ -1218,7 +1223,7 @@
                     <div class="carousel-item h-100 w-100" data-bs-interval="6000">
                         <div class="lookbook-img-wrapper">
                             <img src="assets/img/hero-experential.jpeg" class="lookbook-img"
-                                alt="Experiential Multi Sensory Arena">
+                                alt="Experiential Multi Sensory Arena" loading="lazy" decoding="async">
                         </div>
                         <div class="hero-gradient-overlay"></div>
                         <div class="lookbook-content-container d-flex align-items-end">
@@ -1323,7 +1328,8 @@
 
                 <div class="cap-grid">
                     <div class="cap-image-card magnetic-item" data-aos="fade-up">
-                        <img src="assets/img/beacon3.png" alt="Out of Home Media Infrastructure Grid">
+                        <img src="assets/img/beacon3.png" alt="Out of Home Media Infrastructure Grid" loading="lazy"
+                            decoding="async">
                         <div class="cap-overlay">
                             <h3>Out-of-Home Media</h3>
                             <p>Commanding major high-traffic coordinates with heavy-duty structural billboards and elite
@@ -1332,7 +1338,8 @@
                     </div>
 
                     <div class="cap-image-card magnetic-item" data-aos="fade-up" data-aos-delay="150">
-                        <img src="assets/img/hero-portfolio.jpeg" alt="Immersive Experiential Marketing Campaign Area">
+                        <img src="assets/img/hero-portfolio.jpeg" alt="Immersive Experiential Marketing Campaign Area"
+                            loading="lazy" decoding="async">
                         <div class="cap-overlay">
                             <h3>Experiential Marketing</h3>
                             <p>Architecting temporary public installations, massive cultural fan zones, and premium
@@ -1356,23 +1363,28 @@
                     <div class="col-lg-8" data-aos="fade-left" data-aos-delay="150">
                         <div class="client-grid-wrapper">
                             <div class="client-grid-card magnetic-item">
-                                <img src="assets/img/Moniepointlogo.png" alt="Moniepoint Corporate Identity">
+                                <img src="assets/img/Moniepointlogo.png" alt="Moniepoint Corporate Identity"
+                                    loading="lazy" decoding="async">
                             </div>
                             <div class="client-grid-card magnetic-item">
-                                <img src="assets/img/cocacola.png" alt="Coca-Cola Company Brandmark">
+                                <img src="assets/img/cocacola.png" alt="Coca-Cola Company Brandmark" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="client-grid-card magnetic-item">
-                                <img src="assets/img/itelenergy.png" alt="itel Energy Branding Asset">
+                                <img src="assets/img/itelenergy.png" alt="itel Energy Branding Asset" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="client-grid-card magnetic-item">
-                                <img src="assets/img/knorr.png" alt="Knorr Unilever Branding">
+                                <img src="assets/img/knorr.png" alt="Knorr Unilever Branding" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="client-grid-card magnetic-item">
-                                <img src="assets/img/mtn.png" alt="MTN Telecommunications Grid logo">
+                                <img src="assets/img/mtn.png" alt="MTN Telecommunications Grid logo" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="client-grid-card magnetic-item">
                                 <img src="assets/img/Guinness-Logo.png" style="object-fit: cover; border-radius: 12px;"
-                                    alt="Guinness Corporate Identification">
+                                    alt="Guinness Corporate Identification" loading="lazy" decoding="async">
                             </div>
                         </div>
                     </div>
@@ -1394,7 +1406,7 @@
 
                 <div class="proof-stack">
                     <div class="proof-row-card" data-aos="fade-up">
-                        <img src="assets/img/heroooh.png" alt="Investment Building">
+                        <img src="assets/img/heroooh.png" alt="Investment Building" loading="lazy" decoding="async">
                         <div class="proof-hover-overlay">
                             <span class="eyebrow"
                                 style="font-size: 0.75rem; color: rgba(255,255,255,0.7); margin-bottom: 5px;">Marina
@@ -1411,7 +1423,7 @@
                     </div>
 
                     <div class="proof-row-card" data-aos="fade-up" data-aos-delay="100">
-                        <img src="assets/img/momentum2.png" alt="The Momentum">
+                        <img src="assets/img/momentum2.png" alt="The Momentum" loading="lazy" decoding="async">
                         <div class="proof-hover-overlay">
                             <span class="eyebrow"
                                 style="font-size: 0.75rem; color: rgba(255,255,255,0.7); margin-bottom: 5px;">Ikeja
@@ -1428,7 +1440,7 @@
                     </div>
 
                     <div class="proof-row-card" data-aos="fade-up" data-aos-delay="200">
-                        <img src="assets/img/beacon3.png" alt="The Beacon">
+                        <img src="assets/img/beacon3.png" alt="The Beacon" loading="lazy" decoding="async">
                         <div class="proof-hover-overlay">
                             <span class="eyebrow"
                                 style="font-size: 0.75rem; color: rgba(255,255,255,0.7); margin-bottom: 5px;">Lekki
@@ -1462,14 +1474,16 @@
                             data-bs-pause="false">
                             <div class="carousel-inner">
                                 <div class="carousel-item active" data-bs-interval="2000">
-                                    <img src="assets/img/works/guiness3.jpeg" alt="Guinness Activation Layer 1">
+                                    <img src="assets/img/works/guiness3.jpeg" alt="Guinness Activation Layer 1"
+                                        loading="lazy" decoding="async">
                                 </div>
                                 <div class="carousel-item" data-bs-interval="2000">
-                                    <img src="assets/img/works/guiness4.jpeg" alt="Guinness Activation Layer 2">
+                                    <img src="assets/img/works/guiness4.jpeg" alt="Guinness Activation Layer 2"
+                                        loading="lazy" decoding="async">
                                 </div>
                                 <div class="carousel-item" data-bs-interval="2000">
-                                    <img src="assets/img/works/guiness5.jpeg"
-                                        alt="Guinness Activation Layer 3">
+                                    <img src="assets/img/works/guiness5.jpeg" alt="Guinness Activation Layer 3"
+                                        loading="lazy" decoding="async">
                                 </div>
                             </div>
                         </div>
@@ -1485,13 +1499,16 @@
                             data-bs-ride="carousel" data-bs-pause="false">
                             <div class="carousel-inner">
                                 <div class="carousel-item active" data-bs-interval="2000">
-                                    <img src="assets/img/works/castlelite.jpeg" alt="Castle Lite Activation Layer 1">
+                                    <img src="assets/img/works/castlelite.jpeg" alt="Castle Lite Activation Layer 1"
+                                        loading="lazy" decoding="async">
                                 </div>
                                 <div class="carousel-item" data-bs-interval="2000">
-                                    <img src="assets/img/works/castlelite2.jpeg" alt="Castle Lite Activation Layer 2">
+                                    <img src="assets/img/works/castlelite2.jpeg" alt="Castle Lite Activation Layer 2"
+                                        loading="lazy" decoding="async">
                                 </div>
                                 <div class="carousel-item" data-bs-interval="2000">
-                                    <img src="assets/img/works/castlelite3.jpeg" alt="Castle Lite Activation Layer 3">
+                                    <img src="assets/img/works/castlelite3.jpeg" alt="Castle Lite Activation Layer 3"
+                                        loading="lazy" decoding="async">
                                 </div>
                             </div>
                         </div>
@@ -1530,7 +1547,8 @@
                 <div class="row mb-5">
                     <div class="col-lg-5 mb-4 mb-lg-0">
                         <a href="index.html" class="footer-logo-anchor d-inline-block mb-4 magnetic-item">
-                            <img src="assets/img/logo.png" alt="AI Media Logo" height="50">
+                            <img src="assets/img/logo.png" alt="AI Media Logo" height="50" loading="lazy"
+                                decoding="async">
                         </a>
                         <p class="text-white pe-md-5"
                             style="line-height: 1.6; font-size: 0.95rem; text-transform: none; opacity: 0.7;">Driven by

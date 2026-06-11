@@ -8,6 +8,8 @@
 
     <link class="magnetic-item" rel="icon" href="assets/img/favicon.jpeg" type="image/png">
 
+    <link rel="preload" href="assets/img/hero-portfolio.jpeg" as="image" fetchpriority="high">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -15,7 +17,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
 
     <style>
@@ -1136,7 +1138,7 @@
         <div class="container">
             <nav class="navbar-minimal">
                 <a href="index.html" class="brand-logo magnetic-item">
-                    <img src="assets/img/logo.png" alt="AI Media Logo">
+                    <img src="assets/img/logo.png" alt="AI Media Logo" fetchpriority="high" loading="eager">
                 </a>
                 <button class="menu-trigger magnetic-item" id="menuToggle">
                     <span class="line"></span>
@@ -1178,7 +1180,8 @@
 
         <header class="hero-section">
             <div class="hero-img-wrapper">
-                <img src="assets/img/hero-portfolio.jpeg" class="hero-bg-img" alt="Selected Work">
+                <img src="assets/img/hero-portfolio.jpeg" class="hero-bg-img" alt="Selected Work" fetchpriority="high"
+                    loading="eager" decoding="sync">
             </div>
             <div class="hero-gradient-overlay"></div>
 
@@ -1220,7 +1223,8 @@
                 </div>
 
                 <div class="wide-project-card magnetic-item" data-aos="fade-up">
-                    <img src="assets/img/moniepoint.jpg" alt="Investment Building Marina">
+                    <img src="assets/img/moniepoint.jpg" alt="Investment Building Marina" loading="lazy"
+                        decoding="async">
                     <div class="wide-project-overlay">
                         <span class="eyebrow text-white">Broad Street, Marina</span>
                         <h3>Investment Building</h3>
@@ -1246,7 +1250,7 @@
                 </div>
 
                 <div class="wide-project-card magnetic-item" data-aos="fade-up">
-                    <img src="assets/img/works/star.jpeg" alt="The Beacon Lekki">
+                    <img src="assets/img/works/star.jpeg" alt="The Beacon Lekki" loading="lazy" decoding="async">
                     <div class="wide-project-overlay">
                         <span class="eyebrow text-white">Lekki Phase 1, Lagos</span>
                         <h3>The Beacon</h3>
@@ -1272,7 +1276,7 @@
                 </div>
 
                 <div class="wide-project-card magnetic-item" data-aos="fade-up">
-                    <img src="assets/img/momentum2.png" alt="The Momentum Ikeja">
+                    <img src="assets/img/momentum2.png" alt="The Momentum Ikeja" loading="lazy" decoding="async">
                     <div class="wide-project-overlay">
                         <span class="eyebrow text-white">Allen-Opebi Road, Ikeja</span>
                         <h3>The Momentum</h3>
@@ -1298,7 +1302,7 @@
                 </div>
 
                 <div class="wide-project-card magnetic-item" data-aos="fade-up">
-                    <img src="assets/img/knorr2.png" alt="Airport Hotel Ikeja">
+                    <img src="assets/img/knorr2.png" alt="Airport Hotel Ikeja" loading="lazy" decoding="async">
                     <div class="wide-project-overlay">
                         <span class="eyebrow text-white">Obafemi Awolowo Way, Ikeja</span>
                         <h3>Airport Hotel</h3>
@@ -1341,13 +1345,16 @@
                         data-bs-pause="false">
                         <div class="carousel-inner h-100">
                             <div class="carousel-item active h-100" data-bs-interval="3500">
-                                <img src="assets/img/works/castlelite.jpeg" alt="Castle Lite Event">
+                                <img src="assets/img/works/castlelite.jpeg" alt="Castle Lite Event" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="carousel-item h-100" data-bs-interval="3500">
-                                <img src="assets/img/works/castlelite2.jpeg" alt="Castle Lite Event">
+                                <img src="assets/img/works/castlelite2.jpeg" alt="Castle Lite Event" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="carousel-item h-100" data-bs-interval="3500">
-                                <img src="assets/img/works/castlelite3.jpeg" alt="Castle Lite Event">
+                                <img src="assets/img/works/castlelite3.jpeg" alt="Castle Lite Event" loading="lazy"
+                                    decoding="async">
                             </div>
                         </div>
                     </div>
@@ -1364,13 +1371,16 @@
                         data-bs-pause="false">
                         <div class="carousel-inner h-100">
                             <div class="carousel-item active h-100" data-bs-interval="3500">
-                                <img src="assets/img/trophy1.png" alt="Trophy AFCON Event">
+                                <img src="assets/img/trophy1.png" alt="Trophy AFCON Event" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="carousel-item h-100" data-bs-interval="3500">
-                                <img src="assets/img/trophy2.png" alt="Trophy AFCON Event">
+                                <img src="assets/img/trophy2.png" alt="Trophy AFCON Event" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="carousel-item h-100" data-bs-interval="3500">
-                                <img src="assets/img/trophy3.png" alt="Trophy AFCON Event">
+                                <img src="assets/img/trophy3.png" alt="Trophy AFCON Event" loading="lazy"
+                                    decoding="async">
                             </div>
                         </div>
                     </div>
@@ -1388,13 +1398,16 @@
                         data-bs-pause="false">
                         <div class="carousel-inner h-100">
                             <div class="carousel-item active h-100" data-bs-interval="3500">
-                                <img src="assets/img/works/guiness3.jpeg" alt="Guinness Event">
+                                <img src="assets/img/works/guiness3.jpeg" alt="Guinness Event" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="carousel-item h-100" data-bs-interval="3500">
-                                <img src="assets/img/works/guiness4.jpeg" alt="Guinness Event">
+                                <img src="assets/img/works/guiness4.jpeg" alt="Guinness Event" loading="lazy"
+                                    decoding="async">
                             </div>
                             <div class="carousel-item h-100" data-bs-interval="3500">
-                                <img src="assets/img/works/guiness5.jpeg" alt="Guinness Event">
+                                <img src="assets/img/works/guiness5.jpeg" alt="Guinness Event" loading="lazy"
+                                    decoding="async">
                             </div>
                         </div>
                     </div>
@@ -1420,7 +1433,8 @@
 
                 <div class="vault-grid">
                     <div class="vault-card magnetic-item" data-aos="fade-up" onclick="openModal('trophy')">
-                        <div class="vault-img-wrap"><img src="assets/img/works/trophyafcon7.png" alt="Trophy AFCON">
+                        <div class="vault-img-wrap"><img src="assets/img/works/trophyafcon7.png" alt="Trophy AFCON"
+                                loading="lazy" decoding="async">
                         </div>
                         <div class="vault-body">
                             <h4>Trophy AFCON</h4>
@@ -1432,7 +1446,8 @@
 
                     <div class="vault-card magnetic-item" data-aos="fade-up" data-aos-delay="100"
                         onclick="openModal('hero')">
-                        <div class="vault-img-wrap"><img src="assets/img/works/herohour1.png" alt="Hero Hour"></div>
+                        <div class="vault-img-wrap"><img src="assets/img/works/herohour1.png" alt="Hero Hour"
+                                loading="lazy" decoding="async"></div>
                         <div class="vault-body">
                             <h4>Hero Hour Activation</h4>
                             <p>Direct market activations and strategic experiential engagement designed for high-volume
@@ -1443,8 +1458,8 @@
 
                     <div class="vault-card magnetic-item" data-aos="fade-up" data-aos-delay="200"
                         onclick="openModal('gino')">
-                        <div class="vault-img-wrap"><img src="assets/img/works/guiness5.jpeg"
-                                alt="Guinness Block Party"></div>
+                        <div class="vault-img-wrap"><img src="assets/img/works/guiness5.jpeg" alt="Guinness Block Party"
+                                loading="lazy" decoding="async"></div>
                         <div class="vault-body">
                             <h4>Guinness Block Party</h4>
                             <p>A massive cultural convergence of music, lifestyle, and stout. High energy brand
@@ -1504,7 +1519,8 @@
                 <div class="row mb-5">
                     <div class="col-lg-5 mb-4 mb-lg-0">
                         <a href="index.html" class="footer-logo-anchor d-inline-block mb-4 magnetic-item">
-                            <img src="assets/img/logo.png" alt="AI Media Logo" height="50">
+                            <img src="assets/img/logo.png" alt="AI Media Logo" height="50" loading="lazy"
+                                decoding="async">
                         </a>
                         <p class="text-white pe-md-5"
                             style="line-height: 1.6; font-size: 0.95rem; text-transform: none; opacity: 0.7;">Driven by
@@ -1701,6 +1717,10 @@
                 const img = document.createElement('img');
                 img.src = imgSrc;
                 img.classList.add('thumbnail-img', 'magnetic-item');
+                // Ensuring images dynamically loaded into the modal are also lazy loaded if below fold
+                // (Optional, but safe for network performance)
+                img.loading = "lazy";
+
                 if (index === 0) img.classList.add('active-thumb');
                 img.onclick = () => goToImage(index);
                 thumbnailsContainer.appendChild(img);
